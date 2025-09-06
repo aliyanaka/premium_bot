@@ -1,1 +1,1 @@
-# premium_bot
+# tgbot
